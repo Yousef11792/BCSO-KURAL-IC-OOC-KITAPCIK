@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📘 BCSO – SOP & Kural Kitapçığı</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #1e3a8a, #2563eb);
+      color: #222;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(255,255,255,0.1);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+      backdrop-filter: blur(5px);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #111827;
+      display: flex;
+      justify-content: center;
+      padding: 0.8rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #f4f4f4;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #60a5fa;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    section:hover {
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      color: #1e40af;
+      margin-top: 0;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      margin-bottom: 0.5rem;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #2563eb;
+      font-weight: bold;
+    }
+
+    code {
+      background: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      background: #111827;
+      color: white;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📘 BCSO – Standard Operating Procedures</h1>
+    <p>Kural Kitapçığı</p>
+  </header>
+
+  <nav>
+    <a href="#genel">Genel</a>
+    <a href="#devriye">Devriye</a>
+    <a href="#telsiz">Telsiz</a>
+    <a href="#mudahale">Müdahale</a>
+    <a href="#trafik">Trafik</a>
+    <a href="#tutuklama">Tutuklama</a>
+    <a href="#operasyon">Operasyon</a>
+    <a href="#ekipman">Ekipman</a>
+    <a href="#disiplin">Disiplin</a>
+    <a href="#rp">RP</a>
+  </nav>
+
+  <main>
+    <section id="genel">
+      <h2>1. Genel Kurallar</h2>
+      <ul>
+        <li>Sunucu genel RP kurallarına uyulmalıdır (Fail RP, Powergaming, Metagaming yasaktır).</li>
+        <li>IC ile OOC birbirine karıştırılmamalıdır.</li>
+        <li>Emir-komuta zincirine uyulmalıdır.</li>
+        <li>Departmanın imajını zedeleyecek davranışlardan kaçınılmalıdır.</li>
+        <li>Tüm memurlar disiplinli, saygılı ve ciddi olmalıdır.</li>
+      </ul>
+    </section>
+
+    <section id="devriye">
+      <h2>2. Devriye Prosedürleri</h2>
+      <ul>
+        <li>Devriye en az 2 kişiyle yapılmalıdır.</li>
+        <li>Araç bakımı, yakıt ve ekipman kontrolü önceden yapılmalıdır.</li>
+        <li>Telsiz kontrolü: 10-8 (başlangıç), 10-7 (bitiş).</li>
+        <li>Vatandaşlara gereksiz kimlik kontrolü yapılmaz.</li>
+        <li>Öncelikler: Can güvenliği → Mala zarar → Trafik ihlali.</li>
+      </ul>
+    </section>
+
+    <section id="telsiz">
+      <h2>3. Telsiz Prosedürleri</h2>
+      <ul>
+        <li>Telsiz konuşmaları kısa ve net olmalıdır.</li>
+        <li>Kodlar: 10-20 (konum), 10-4 (anlaşıldı), 10-7 (devre dışı).</li>
+        <li>Spam yasaktır.</li>
+        <li>Küfür, argo, OOC konuşmalar yasaktır.</li>
+      </ul>
+    </section>
+
+    <section id="mudahale">
+      <h2>4. Müdahale ve Güç Kullanma</h2>
+      <ul>
+        <li>Ölümcül güç son çare olmalıdır.</li>
+        <li>Sıra: İkaz → Caydırıcı güç → Fiziksel güç.</li>
+        <li>Silah sadece tehdit varsa çekilir.</li>
+        <li>Vatandaşa şiddet yasaktır (RDM = uzaklaştırma).</li>
+        <li>Silah kullanıldıysa rapor tutulur.</li>
+      </ul>
+    </section>
+
+    <section id="trafik">
+      <h2>5. Trafik & Kovalamaca</h2>
+      <ul>
+        <li>Takip öncesi amire bilgi verilir: <code>10-80 Siyah Sultan, Vinewood</code></li>
+        <li>Sivil güvenlik tehlikeye atılamaz.</li>
+        <li>PIT manevrası sadece Amir onayıyla yapılır.</li>
+        <li>Takip sonrası rapor zorunludur.</li>
+      </ul>
+    </section>
+
+    <section id="tutuklama">
+      <h2>6. Tutuklama & Gözaltı</h2>
+      <ul>
+        <li>Haklar okunmadan kelepçe takılamaz.</li>
+        <li>Arama öncesi bilgilendirme yapılır.</li>
+        <li>Deliller RP’ye uygun kaydedilir.</li>
+        <li>Kötü muamele yasaktır.</li>
+      </ul>
+    </section>
+
+    <section id="operasyon">
+      <h2>7. Operasyon</h2>
+      <ul>
+        <li>Kıdemli kişi komutayı devralır.</li>
+        <li>Plan yapılmadan operasyon olmaz.</li>
+        <li>Görev dağılımı: Giriş → Destek → Keskin nişancı.</li>
+        <li>Operasyon sonrası rapor zorunludur.</li>
+      </ul>
+    </section>
+
+    <section id="ekipman">
+      <h2>8. Ekipman Kullanımı</h2>
+      <ul>
+        <li>Görevde olmayan personel ekipman kullanamaz.</li>
+        <li>Polis araçları kişisel işlerde kullanılamaz.</li>
+        <li>Silahlar sadece görevde kullanılmalıdır.</li>
+        <li>Bodycam her görevde açık olmalıdır.</li>
+      </ul>
+    </section>
+
+    <section id="disiplin">
+      <h2>9. Disiplin Kuralları</h2>
+      <ul>
+        <li>Amir emirlerine uymayan personele işlem yapılır.</li>
+        <li>Yetki kötüye kullanımı yasaktır.</li>
+        <li>Devamlı ihlal yapanlar uzaklaştırılır.</li>
+        <li>Amirler adil davranmak zorundadır.</li>
+      </ul>
+    </section>
+
+    <section id="rp">
+      <h2>10. RP Kuralları (Ekstra)</h2>
+      <ul>
+        <li>Cop Baiting yasaktır.</li>
+        <li>Polisler kötü niyetli RP yapamaz.</li>
+        <li>Combat log yasaktır.</li>
+        <li>Senaryolar gerçekçi olmalıdır.</li>
+        <li>Polisler RP sürekliliğini sağlar.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    📌 Bu kural kitabı BCSO personelinin hem IC hem de OOC düzeni koruması için hazırlanmıştır.
+  </footer>
+</body>
+</html>
